@@ -1,0 +1,4 @@
+*.o
+*.bin
+os.img
+STUDY_GUIDE.*
